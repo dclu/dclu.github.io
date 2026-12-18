@@ -126,9 +126,5 @@
   "sun2017intrinsic": {
     "categories": "cond-mat.supr-con",
     "keywords": "Superconductivity, transport, Fe-based superconductor"
-  },
-  "lu2017vortex": {
-    "categories": "cond-mat.supr-con",
-    "keywords": "Vortex dynamics, time-dependent Ginzburg-Landau, pinning"
   }
 }
