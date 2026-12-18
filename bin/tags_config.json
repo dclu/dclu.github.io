@@ -1,4 +1,12 @@
 {
+  "Lu:2026surgery": {
+    "categories": "quant-ph, cond-mat.str-el, math-ph",
+    "keywords": "lattice surgery, surface codes, Hopf algebras, quantum doubles"
+  },
+  "Wang:2026josephson": {
+    "categories": "cond-mat.str-el, cond-mat.mes-hall",
+    "keywords": "fractional Josephson effect, boundary anyon condensation, quantum Hall bilayers"
+  },
   "GarciaSepulveda:2026anyon": {
     "categories": "cond-mat.str-el, hep-th, math.QA",
     "keywords": "Anyon proliferation, anyon superconductivity, Chern-Simons-Higgs transitions, conformal embeddings"
